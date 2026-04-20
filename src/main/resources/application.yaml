@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: Air transportation
+  datasource:
+    username: user
+    password: user
+    url: jdbc:postgresql://localhost:5432/postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: create
+    properties:
+      hibernate.hibernate.default_schema: bookings
+
+  sql:
+    init:
+      mode: always
+
