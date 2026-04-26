@@ -5,7 +5,6 @@ import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
-import org.hibernate.annotations.Check;
 
 import java.util.List;
 
@@ -18,7 +17,7 @@ import java.util.List;
 public class Aircraft {
 
     @Id
-    @Column(name = "aircraft_code", nullable = false, columnDefinition = "char(3)")
+    @Column(name = "aircraft_code", nullable = false, columnDefinition = "bpchar(3)")
     private String aircraftCode;
 
     @Column(name = "model", nullable = false, columnDefinition = "text")

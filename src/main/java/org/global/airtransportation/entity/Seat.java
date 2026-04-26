@@ -29,7 +29,7 @@ public class Seat {
 
     @MapsId("aircraftCode")
     @ManyToOne(optional = false)
-    @JoinColumn(name = "aircraft_code", nullable = false)
+    @JoinColumn(name = "aircraft_code", columnDefinition = "bpchar(3)")
     @OnDelete(action = OnDeleteAction.CASCADE)
     private Aircraft aircraft;
 
@@ -41,7 +41,7 @@ public class Seat {
     @NoArgsConstructor
     @EqualsAndHashCode(of = {"aircraftCode", "seatNo"})
     public static class SeatId implements Serializable {
-        @Column(name = "aircraft_code", nullable = false, columnDefinition = "char(3)")
+        @Column(name = "aircraft_code", nullable = false, columnDefinition = "bpchar(3)")
         private String aircraftCode;
 
         @Column(name = "seat_no", nullable = false, length = 4)

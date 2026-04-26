@@ -15,7 +15,7 @@ import java.util.List;
 @Table(name = "bookings", schema = "bookings")
 public class Booking {
     @Id
-    @Column(name = "book_ref", nullable = false, columnDefinition = "char(6)")
+    @Column(name = "book_ref", nullable = false, columnDefinition = "bpchar(6)")
     private String bookRef;
 
     @Column(name = "book_date", nullable = false)

@@ -16,7 +16,7 @@ import java.util.List;
 @Table(name = "airports", schema = "bookings")
 public class Airport {
     @Id
-    @Column(name = "airport_code", nullable = false, columnDefinition = "char(3)")
+    @Column(name = "airport_code", nullable = false, columnDefinition = "bpchar(3)")
     private String airportCode;
 
     @Column(name = "airport_name", nullable = false, columnDefinition = "text")

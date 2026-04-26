@@ -39,7 +39,7 @@ public class TicketFlight {
 
     @MapsId("ticketNo")
     @ManyToOne(optional = false)
-    @JoinColumn(name = "ticket_no", nullable = false)
+    @JoinColumn(name = "ticket_no", nullable = false, columnDefinition = "bpchar(13)")
     private Ticket ticket;
 
     @OneToMany(mappedBy = "ticketFlight")
@@ -51,7 +51,7 @@ public class TicketFlight {
     @EqualsAndHashCode(of = {"ticketNo", "flightId"})
     public static class TicketFlightId implements Serializable {
 
-        @Column(name = "ticket_no", columnDefinition = "char(13)", nullable = false)
+        @Column(name = "ticket_no", columnDefinition = "bpchar(13)", nullable = false)
         private String ticketNo;
 
         @Column(name = "flight_id", nullable = false)

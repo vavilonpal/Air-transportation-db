@@ -4,7 +4,6 @@ import jakarta.persistence.*;
 import lombok.*;
 
 import java.io.Serializable;
-import java.util.Objects;
 
 @Getter
 @Setter
@@ -44,7 +43,7 @@ public class BoardingPass {
     @NoArgsConstructor
     @EqualsAndHashCode(of = {"ticketNo", "flightId"})
     public static class BoardingPassId implements Serializable{
-        @Column(name = "ticket_no", columnDefinition = "char(13)", nullable = false)
+        @Column(name = "ticket_no", columnDefinition = "bpchar(13)", nullable = false)
         private String ticketNo;
 
         @Column(name = "flight_id", nullable = false)

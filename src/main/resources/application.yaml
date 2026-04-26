@@ -4,12 +4,12 @@ spring:
   datasource:
     username: user
     password: user
-    url: jdbc:postgresql://localhost:5432/postgres
+    url: jdbc:postgresql://localhost:5432/demo
     driver-class-name: org.postgresql.Driver
 
   jpa:
     hibernate:
-      ddl-auto: create
+      ddl-auto: validate
     properties:
       hibernate.hibernate.default_schema: bookings
 

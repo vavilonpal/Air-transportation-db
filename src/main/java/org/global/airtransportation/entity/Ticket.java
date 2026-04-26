@@ -13,7 +13,7 @@ import java.util.List;
 public class Ticket {
 
     @Id
-    @Column(name = "ticket_no", columnDefinition = "char(13)", nullable = false)
+    @Column(name = "ticket_no", columnDefinition = "bpchar(13)", nullable = false)
     private String ticketNo;
 
     @Column(name = "passenger_id", length = 20, nullable = false)

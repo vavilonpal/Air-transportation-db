@@ -33,9 +33,9 @@ public class Flight {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "flight_id", nullable = false)
-    private Long id;
+    private Integer id;
 
-    @Column(name = "flight_no", nullable = false, columnDefinition = "char(6)")
+    @Column(name = "flight_no", nullable = false, columnDefinition = "bpchar(6)")
     private String flightNo;
 
     @Column(name = "scheduled_departure", nullable = false)
